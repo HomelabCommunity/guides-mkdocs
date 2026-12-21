@@ -1,4 +1,8 @@
-site_name: Homelab Learning by Sir Ram
+site_name: Homelab Guides
+site_url: https://docs.homelab.place/
+repo_url: https://github.com/HomelabCommunity/guides-mkdocs
+repo_name: HomelabCommunity/guides-mkdocs
+edit_uri: edit/main/docs/
 markdown_extensions:
   - attr_list
   - admonition
@@ -13,7 +17,9 @@ markdown_extensions:
       guess_lang: true
   - pymdownx.keys
   - pymdownx.mark
-  - pymdownx.snippets
+  - pymdownx.snippets:
+      base_path: [includes]
+      check_paths: true
   - pymdownx.tabbed
   - pymdownx.tilde
   - pymdownx.superfences
@@ -22,6 +28,39 @@ markdown_extensions:
   - toc:
       permalink: ""
 #      toc_depth: 5
+
+nav:
+  - Community:
+    - Welcome: index.md
+    - community/community_info.md
+    - community/contributing.md
+    - community/culture_guide.md
+  - Automation & Orchestration:
+    - Automation/index.md
+    - Docker:
+      - Automation/Docker/compose.md
+    - Terraform:
+      - Automation/Terraform/encrypting-secrets-with-sops.md
+  - Cloudflare:
+    - Cloudflare/index.md
+    - Cloudflare/ddns-with-curl.md
+  - Hardware:
+    - Hardware/index.md
+    - Hardware/Memory/dimm-types.md
+#    - Hardware/Raid Card Flashing.md
+  - Monitoring:
+    - Monitoring/index.md
+  - Networking:
+    - Networking/index.md
+  - Security:
+    - Security/index.md
+  - Projects:
+    - Projects/index.md
+    - Projects/car_thing.md
+  - Storage:
+    - Storage/index.md
+  - Virtualization:
+    - Virtualization/index.md
 
 plugins:
 #  - include-markdown:
@@ -83,6 +122,9 @@ plugins:
         # Recyclarr redirects
         #Recyclarr/recyclarr-configs.md: https://recyclarr.dev/wiki/guide-configs/
         #Recyclarr/recyclarr-configs-sqp.md: https://recyclarr.dev/wiki/sqp-configs/
+
+watch:
+  - includes
 
 theme:
   name: material
