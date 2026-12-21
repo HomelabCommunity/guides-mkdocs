@@ -131,3 +131,5 @@ Rather than use the API, GlanceThing *currently* uses a token from open.spotify.
 
 !!! note
     ***GlanceThing runs in memory, and doesn't perma install like DeskThing does.*** Instead of opening GlanceThing on your computer every time you plug in the Car Thing, and reinstalling, you can click on the cog in the top right of GlanceThing, and toggle the auto install option. This will auto reinstall GlanceThing every time it sees a Car Thing that doesn't have it running, so you don't have to load it into memory every boot.
+
+[Broken link for the build test](this-page-does-not-exist.md)
