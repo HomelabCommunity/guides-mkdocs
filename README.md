@@ -29,3 +29,7 @@ Pages are Markdown files in [`docs/`](docs/). The menu, theme and extensions are
 - **`main`**: the live site. It is updated by a pull request from `development`, and Cloudflare Pages deploys each merge.
 
 Both branches only accept pull requests that pass the `build` check.
+
+## License
+
+Guides are [CC BY-NC-SA 4.0](LICENSE) and code samples are [MIT](LICENSE-CODE), except pages by some other authors. See [LICENSING.md](LICENSING.md).

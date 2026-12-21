@@ -15,6 +15,7 @@ We welcome any and all contributions to the Homelab Community guides.
 - Open pull requests against the **`development`** branch, not `main`. GitHub may preselect `main`, so check the base branch.
 - Every pull request is tested automatically: the `build` check fails on problems such as broken links, and must pass before merging. For contributors outside the HomelabCommunity organization, a maintainer has to approve the test run first.
 - Merged changes go live when `development` is next released to `main`.
+- By opening a pull request you agree to license your text under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) and your code samples under [MIT](https://github.com/HomelabCommunity/guides-mkdocs/blob/main/LICENSE-CODE). Only submit work you wrote or have permission to share, and credit your sources.
 
 ## Working locally
 
