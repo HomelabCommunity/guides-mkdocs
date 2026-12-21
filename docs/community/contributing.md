@@ -12,6 +12,9 @@ We welcome any and all contributions to the Homelab Community guides.
 - You can suggest an edit to any page with the **Edit on HomelabCommunity/guides-mkdocs** link at the top right of the page.
 - To create a new page, you can use the [GitHub browser interface](https://github.com/HomelabCommunity/guides-mkdocs); the content is in `docs`.
     - Please read about [the site layout](#site-layout) before creating a new page.
+- Open pull requests against the **`development`** branch, not `main`. GitHub may preselect `main`, so check the base branch.
+- Every pull request is tested automatically: the `build` check fails on problems such as broken links, and must pass before merging. For contributors outside the HomelabCommunity organization, a maintainer has to approve the test run first.
+- Merged changes go live when `development` is next released to `main`.
 
 ## Working locally
 

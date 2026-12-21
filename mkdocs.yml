@@ -2,7 +2,7 @@ site_name: Homelab Guides
 site_url: https://docs.homelab.place/
 repo_url: https://github.com/HomelabCommunity/guides-mkdocs
 repo_name: HomelabCommunity/guides-mkdocs
-edit_uri: edit/main/docs/
+edit_uri: edit/development/docs/
 markdown_extensions:
   - attr_list
   - admonition
