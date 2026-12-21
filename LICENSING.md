@@ -21,7 +21,7 @@ These pages are **not covered by the licenses above**, including their code samp
 | [UDIMM vs RDIMM vs LRDIMM](docs/Hardware/Memory/dimm-types.md) | CJ | HomelabCommunity/guides, 2023, no license |
 | [Community Info](docs/community/community_info.md) | tigattack | HomelabCommunity/guides, 2023, no license |
 | [Spotify CarThing](docs/Projects/car_thing.md) | TechGeek01 | This site |
-| [Homelab Culture Guide](docs/community/culture_guide.md) | [Zoey](https://github.com/zekesonxx), with a section by Ram Stick | This site |
+| [Homelab Culture Guide](docs/community/culture_guide.md), except the "How Not to Homelab" section by Ram Stick, which is CC BY-NC-SA 4.0 | [Zoey](https://github.com/zekesonxx) | This site |
 
 When an author agrees, remove their row and note it in the pull request.
 
